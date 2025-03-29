@@ -1,6 +1,6 @@
-# 🎓 Audio-Visual Conversation Analysis — Project Wiki
+# 🎓 Audio-Visual Gesprächsanalyse — Project Wiki
 
-Welcome to the documentation hub for our AI system analyzing human conversation through audio and visual data. This wiki is structured by team and module, and will grow with the project.
+Willkommen auf der Dokumentationsplattform für unser KI-System, das menschliche Gespräche anhand von Audio- und Videodaten analysiert. Dieses Wiki ist nach Team und Modul gegliedert und wird mit dem Projekt wachsen.
 
 ---
 
@@ -38,7 +38,7 @@ Welcome to the documentation hub for our AI system analyzing human conversation 
 
 ## 🔗 Fusion Team
 
-- [Feature-Level vs Decision-Level Fusion](Fusion-Strategies)
+- [Fusion Strategies](Fusion-Strategies)
 - [Multimodal Synchronization](Multimodal-Synchronization)
 
 ---
@@ -46,7 +46,7 @@ Welcome to the documentation hub for our AI system analyzing human conversation 
 ## 🧪 Evaluation Team
 
 - [Metrics & Methodology](Evaluation-Metrics-and-Methodology)
-- [Ablation & Testing Plan](Ablation-and-Testing-Plan)
+- [Testing Plan](Testing-Plan)
 - [Model Performance Dashboard](Model-Performance-Dashboard)
 
 ---
@@ -54,7 +54,6 @@ Welcome to the documentation hub for our AI system analyzing human conversation 
 ## 📝 Documentation & Reporting
 
 - [README Guidelines](README-Guidelines)
-- [Model Cards](Model-Cards)
 - [Final Report Components](Final-Report-Components)
 
 ---
