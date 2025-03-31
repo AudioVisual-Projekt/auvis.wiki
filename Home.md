@@ -77,7 +77,7 @@ Willkommen auf der Dokumentationsplattform für unser KI-System, das menschliche
 
 ## 📌 Notes & Decisions
 
-- [Meeting Minutes](📝 Meeting Minutes)
+- [📝 Meeting Minutes](Meeting Minutes)
 - [Design Decisions](Design-Decisions)
 - [Open Questions](Open-Questions)
 
