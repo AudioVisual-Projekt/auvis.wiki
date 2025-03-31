@@ -31,9 +31,9 @@ Vor jedem Commit testen:
 
 
 🧠 Git-Workflow  
-Kleine, klare Commits (z. B. feat: add video analysis module)  
+Kleine, klare Commits (z. B. feat: add video analysis module)   
 Branches für Features/Bugfixes  
-Nicht auf main commiten, es wird nur neuer code über
-nur über merges von gereviewten feature branches ergänzt.
+Nicht auf main commiten, es wird nur neuer code über  
+nur über merges von gereviewten feature branches ergänzt.  
 
 Regelmäßig pullen & pushen  
