@@ -1,10 +1,10 @@
 🐍🐍 Python Ways of Working 🐍🐍
 
-🛠️ Setup
-- Nutze eine virtuelle Umgebung:
-python -m venv .venv
-source .venv/bin/activate
-requirements.txt 
+🛠️ Setup  
+- Nutze eine virtuelle Umgebung:  
+python -m venv .venv  
+source .venv/bin/activate  
+requirements.txt   
 
 Falls neue requirements benötigt werden füge sie in 
 der requirements.txt hinzu
