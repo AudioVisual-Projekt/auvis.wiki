@@ -68,7 +68,7 @@ Willkommen auf der Dokumentationsplattform für unser KI-System, das menschliche
 ---
 
 ## 🧰 Dev & Infra
-- [Ways of working](Ways of working)
+- [Ways of working](Ways-of-working)
 - [Code Structure](Code-Structure)
 - [DVC & Dataset Versioning](Dataset-Versioning)
 
