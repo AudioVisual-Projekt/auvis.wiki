@@ -18,19 +18,19 @@ project/
 ├── README.md  
 └── .gitignore  
 
-✨ Code-Stil
-Verwende für Produktion Code .py files. Für investigations sind .ipynb´s ok.
-Aussagekräftige Namen, kurze Funktionen
-Docstrings und sinnvolle Kommentare schreiben.
--> Beschreibe "Warum wurde etwas so gemacht" und nicht was gemacht wurde.
+✨ Code-Stil  
+Verwende für Produktion Code .py files. Für investigations sind .ipynb´s ok.  
+Aussagekräftige Namen, kurze Funktionen  
+Docstrings und sinnvolle Kommentare schreiben.  
+-> Beschreibe "Warum wurde etwas so gemacht" und nicht was gemacht wurde.  
 
-🧪 Testing
-Nutze pytest für Unit Tests
-Tests in tests/ ablegen
-Vor jedem Commit testen:
+🧪 Testing  
+Nutze pytest für Unit Tests  
+Tests in tests/ ablegen  
+Vor jedem Commit testen:  
 
 
-🧠 Git-Workflow
-Kleine, klare Commits (z. B. feat: add video analysis module)
-Branches für Features/Bugfixes
-Regelmäßig pullen & pushen
+🧠 Git-Workflow  
+Kleine, klare Commits (z. B. feat: add video analysis module)  
+Branches für Features/Bugfixes  
+Regelmäßig pullen & pushen  
