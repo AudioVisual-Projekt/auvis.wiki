@@ -41,7 +41,9 @@ Regelmäßig pullen & pushen
 📚 Board
 - "Aufgaben" ToDo  => In progress => In Review => Done
 
-- ToDo: Die Aufgaben werden besprochen, sodass jeder die Aufgaben versteht  
+- ToDo: Die Aufgaben werden besprochen, sodass jeder die Aufgaben versteht   
+  Ergänzen von passenden Labels (Audio, Frontend, Visuell, .. )
+
 - In progess: eine oder mehrere Personen arbeiten an der Userstory  
   Code wird in einem neuen Branch ergänzt.  
   Branch naming convention: Bsp für Aufgabe #8 des Boards  
