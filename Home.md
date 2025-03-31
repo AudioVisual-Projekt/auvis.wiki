@@ -68,10 +68,9 @@ Willkommen auf der Dokumentationsplattform für unser KI-System, das menschliche
 ---
 
 ## 🧰 Dev & Infra
-
-- [DVC & Dataset Versioning](Dataset-Versioning)
+- [Ways of working](Ways of working)
 - [Code Structure](Code-Structure)
-- [CI/CD Pipeline](CI-CD-Pipeline)
+- [DVC & Dataset Versioning](Dataset-Versioning)
 
 ---
 
