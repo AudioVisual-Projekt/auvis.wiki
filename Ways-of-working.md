@@ -35,5 +35,19 @@ Kleine, klare Commits (z. B. feat: add video analysis module)
 Branches für Features/Bugfixes  
 Nicht auf main commiten, es wird nur neuer code über  
 nur über merges von gereviewten feature branches ergänzt.  
-
 Regelmäßig pullen & pushen  
+
+
+📚 Board
+- "Aufgaben" ToDo  => In progress => In Review => Done
+- ToDo: Die Aufgaben werden besprochen, sodass jeder die Aufgaben versteht
+- In progess: eine oder mehrere Personen arbeiten an der Userstory
+  Code wird in einem neuen Branch ergänzt.
+  Branch naming convention:
+  feature/008_github_schulung
+
+
+- In Review, Personen die nicht bei der Implementierung dabei waren überprüfen den code
+-
+-
+-
