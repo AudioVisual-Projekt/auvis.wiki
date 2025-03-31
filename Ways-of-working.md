@@ -9,8 +9,8 @@ requirements.txt
 Falls neue requirements benötigt werden füge sie in 
 der requirements.txt hinzu
 
-📁 Struktur
-project/
+📁 Struktur  
+project/  
 ├── .venv/  
 ├── src/  
 ├── tests/  
