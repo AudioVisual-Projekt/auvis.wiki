@@ -49,6 +49,6 @@ Regelmäßig pullen & pushen
   nachdem der letzte commit wird ein Pull request (PR) erstellt.
 
 - In Review, Personen die nicht bei der Implementierung dabei waren überprüfen den code
-- 
--
--
+- Nach dem Freigeben des Reviews, wird der PR gemerged.
+- Aufgabe in "Done" schieben.
+
