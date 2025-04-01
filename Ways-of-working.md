@@ -1,4 +1,4 @@
-🐍🐍 Python Ways of Working 🐍🐍
+# 🐍🐍 Python Ways of Working 🐍🐍
 
 🛠️ Setup  
 - Nutze eine virtuelle Umgebung:  
