@@ -1,6 +1,6 @@
 # Ways of Working
 
-##🛠️ Setup  
+## 🛠️ Setup  
 - Nutze eine virtuelle Umgebung:  
 python -m venv .venv  
 source .venv/bin/activate  
