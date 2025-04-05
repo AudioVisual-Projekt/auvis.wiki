@@ -1,6 +1,7 @@
 # 🗓️ 05.04.2025 – 1. Meeting Audio Team
 
 ---
+![grafik](https://github.com/user-attachments/assets/d581c2d9-593e-419d-bfbd-dbac0ddbb3de)
 
 ## 1. Vorstellung des Audioprozesses (Visualisierung in [Miro](https://miro.com/app/board/uXjVMHYy3CU=/))
 
