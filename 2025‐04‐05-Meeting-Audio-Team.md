@@ -88,7 +88,7 @@
 
 ---
 
-## Nächste Schritte
+## ✅ Vereinbarte To-Dos
 
 - Alison klärt Timestamp-Abstimmung mit dem Videoteam sowie den Vorschlag für den Umgang mit den Datensätzen mit dem Daten-Team.
 - Alle: Umsetzung der Zulieferungen für die Beantwortung der Leitfragen.
