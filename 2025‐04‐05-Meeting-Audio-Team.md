@@ -1,4 +1,4 @@
-# Meeting Minutes – 05.04.2025
+# 🗓️ 05.04.2025 – 1. Meeting Audio Team
 
 ---
 
