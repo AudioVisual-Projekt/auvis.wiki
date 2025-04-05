@@ -2,7 +2,7 @@
 
 ---
 
-## 1. Vorstellung des Audioprozesses (Visualisierung in Miro)
+## 1. Vorstellung des Audioprozesses (Visualisierung in [Miro](https://miro.com/app/board/uXjVMHYy3CU=/))
 
 **a) Input:**  
 - Video als `.mp4`, `.mov`, `.mkv`
