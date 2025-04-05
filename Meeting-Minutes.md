@@ -5,7 +5,7 @@ Willkommen zu unserem Protokollbereich. Hier dokumentieren wir unsere Teamtreffe
 ## 📅 Übersicht nach Datum
 
 - [2025-03-25 – Kick-off Meeting](2025-03-25-Kick-off-Meeting)
-- [2025‐04‐05 Meeting Audio Team](2025‐04‐05-Meeting-Audio-Team)
+- [2025‐04‐05 – Meeting Audio Team](2025‐04‐05-Meeting-Audio-Team)
 
 
 ---
