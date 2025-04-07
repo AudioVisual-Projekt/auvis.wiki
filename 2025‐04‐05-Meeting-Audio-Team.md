@@ -72,6 +72,17 @@
 **c) Welche Tools oder Modelle dafür infrage kommen – inklusive Vor- und Nachteilen:**  
 - Dagmar für: Speech-to-Text, Speech Diarization, Denoising  
 - Alison für: Acoustic Features Extraction, Embedding Extraction
+### 🔊 Denoising Models/Tools (with Pricing)
+
+| Model/Tool             | Features                          | Pros                                                                 | Cons                                                        | **Price**                             |
+|------------------------|-----------------------------------|----------------------------------------------------------------------|-------------------------------------------------------------|---------------------------------------|
+| **RNNoise** (Xiph)     | RNN-based, real-time denoising    | - Very lightweight<br>- Real-time capable<br>- C implementation      | - Moderate quality<br>- Outdated vs DL models               | 🟢 Free & open-source (BSD)           |
+| **Demucs** (Meta AI)   | Conv-TasNet + LSTM                | - High-quality<br>- Supports music/speech<br>- Python, GPU-ready    | - Large model<br>- Not real-time                            | 🟢 Free & open-source (MIT)           |
+| **VoiceFixer**         | Restores degraded voice           | - Speech-focused<br>- Good on low-quality data                      | - Limited community<br>- Requires GPU                       | 🟢 Free & open-source                 |
+| **DeepFilterNet v2**   | Neural filter, real-time speech   | - HPC/embedded friendly<br>- Maintained<br>- Lightweight            | - Limited docs/examples                                     | 🟢 Free & open-source (MIT)           |
+| **Adobe Enhance**      | Cloud-based AI cleanup            | - Studio-level enhancement<br>- No tuning needed                    | - Privacy concerns<br>- Cloud only                          | 🔴 Free (limited); Pro ~€25–50/month  |
+| **Whisper-JAX**        | ASR + noise robustness            | - Fast on TPUs<br>- Multilingual<br>- Transcribes + denoises       | - High memory<br>- Needs TPU/GPU                            | 🟢 Free; compute ~€0.10/hr on Colab    |
+
 
 **d) Mögliche Risiken und Herausforderungen im Rahmen des Projekts:**  
 - Johanna
