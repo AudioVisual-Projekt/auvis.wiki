@@ -63,7 +63,6 @@
 ## 3. Aufteilung der Leitfragen für das nächste große Gruppentreffen
 
 **a) Mit welchen Aufgaben Eure Teilgruppe im Projektverlauf voraussichtlich konfrontiert sein wird:**  
-- Alison (Prozessvisualisierung + Aufgabenübersicht)
 ![image](https://github.com/user-attachments/assets/c8c96394-7cf1-4901-ba30-fd673ce54dda)
 
 
